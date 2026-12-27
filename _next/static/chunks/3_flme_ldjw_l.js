@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,20032,a=>{"use strict";var b=a.i(18566),c=a.i(71645),d=a.i(97932);a.s(["SmoothScroll",0,function(){let a=(0,b.usePathname)();return(0,c.useEffect)(d.p,[]),(0,c.useEffect)(()=>((0,d.k)()?.scrollTo(window.scrollY,{immediate:!0,force:!0}),(0,d.L)()),[a]),null}])}]);

@@ -1,0 +1,1 @@
+.section-title{font:var(--heading)}.section-title__line{text-wrap:balance;width:fit-content;display:block}.section-title__line+.section-title__line{margin-left:var(--indent)}.section-title--accent .section-title__line:last-of-type{background:var(--accent);color:#0000;-webkit-background-clip:text;background-clip:text;margin-bottom:-.25em;padding-bottom:.25em}
