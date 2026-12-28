@@ -10,12 +10,12 @@
 :HL["/brimmo-homepage-2027/_next/static/media/borna_regular_italic-s.p.092iimwcdq7qt.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/brimmo-homepage-2027/_next/static/media/db4845a53d7a5ff7-s.p.1wc2mf9hp9pav.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/brimmo-homepage-2027/_next/static/chunks/3fmnbn8sfgsdx.css","style"]
-:HL["/brimmo-homepage-2027/_next/static/chunks/1-93j3_n7hpal.css","style"]
+:HL["/brimmo-homepage-2027/_next/static/chunks/0pun8q5p4bkcl.css","style"]
 :HL["/brimmo-homepage-2027/_next/static/chunks/2ip_m0ib0sltq.css","style"]
 :HL["/brimmo-homepage-2027/_next/static/chunks/3xhk3z0mgub4k.css","style"]
-:HL["/brimmo-homepage-2027/_next/static/chunks/3k_edac5lbjfj.css","style"]
-:HL["/brimmo-homepage-2027/_next/static/chunks/1fi_8cii_zlcu.css","style"]
-:HL["/brimmo-homepage-2027/_next/static/chunks/290j_zxhiqysv.css","style"]
+:HL["/brimmo-homepage-2027/_next/static/chunks/32ydxrrdw2ldy.css","style"]
+:HL["/brimmo-homepage-2027/_next/static/chunks/0cjtumet1g1ls.css","style"]
+:HL["/brimmo-homepage-2027/_next/static/chunks/0pye4j7hffkaw.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"(site)","h":96,"c":"$Q2"}]]
-0:{"b":"DjqXJZpcRhsof3PQDdUfi","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"b_9dqG7L7GqEsmfgUvBUE","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
